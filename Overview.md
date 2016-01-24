@@ -1,0 +1,2 @@
+# OVERVIEW OF KIXLEY  
+Kixley is a text adventure. It has no graphics or sound (yet!), and you type commands into text boxes instead of clicking buttons. Though this may sound pretty boring, text adventures can be very good games. Text adventures are like books. Books can have pictures, but when they don't, you can create your own colorful picture of the characters and the scene. 
