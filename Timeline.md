@@ -10,6 +10,7 @@
 
 |* December 18, 2015: The Kixley crew finishes the then called Kixley Beta 1.1, which got rid of the suicide function, added the shop, and added monster names.  
 |  
+
 |* December 22, 2015: All Kixley versions are changed from Beta to Alpha.  
 |
 
