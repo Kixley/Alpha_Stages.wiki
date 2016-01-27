@@ -1,4 +1,4 @@
-                                             TIMELINE (Not finished)
+                                   TIMELINE (Not finished)
 |* December 15, 2015: Ethan Lai creates some code, titled 'Game'. Made in Mozilla Firefox's Scratchpad, it was the start of the epic saga called Kixley.  
 |  
 
