@@ -17,4 +17,13 @@
 |* December 23, 2015: Kixley crew finishes Kixley Alpha 1.2, which was a big update that finished items, finished difficulty, created a menu, a magic system, classes, achievements, saving, and story.  
 |  
 
-|* January 6, 2016: Colin shares Kixley with John Georgiades and Cameron Jordan, thus completing the Kixley crew (to date). Along with this, Kixley Alpha 1.3 breaks.  
+|* January 6, 2016: Colin shares Kixley with John Georgiades and Cameron Jordan, thus completing the Kixley crew (to date). Along with this, Kixley Alpha 1.3 breaks. Kixley crew moves back to Alpha 1.2.  
+|
+
+|* January 9, 2016: Kixley crew moves to a .js file.  
+|
+
+|* January 11, 2016: Kixley crew panics after finding out the .js is corrupted.  
+|
+
+|* February 1, 2016: Kixley crew plans to enter Beta stages at this time.
