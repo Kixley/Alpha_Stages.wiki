@@ -24,4 +24,4 @@ If the monster you're fighting is just too strong, then this option will save th
 
 That's about it!
 
-Next >
+[Next >](https://github.com/Kixley/Alpha_Stages/wiki/Guide-Part-2)
