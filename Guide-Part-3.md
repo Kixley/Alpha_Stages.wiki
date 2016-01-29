@@ -12,11 +12,11 @@ Knights are very good at fighting, but know that Barbarians go a little overboar
 Motto: "Sword at the ready!"
 
 ### Mage  
-Mages train themselves ceaselessly in magic. Attack - 2, BoD + 100, Spell Effectiveness Times 1.5
+Mages train themselves ceaselessly in magic. Attack - 2, BoD + 100, Spell Effectiveness Times 1.5  
 Motto: "Magic is cool."
 
 ### Barbarian  
-Barbarians think that Knights are _way_ too wimpy. As a result, they do intensive strength training, while overlooking cardio workouts. Attack + 4, Health - 25
+Barbarians think that Knights are _way_ too wimpy. As a result, they do intensive strength training, while overlooking cardio workouts. Attack + 4, Health - 25  
 Motto: "ONE-HIT WONDER"
 
 [< Previous](https://github.com/Kixley/Alpha_Stages/wiki/Guide-Part-2) | [Next >](https://github.com/Kixley/Alpha_Stages/wiki/Guide-Part-4)
