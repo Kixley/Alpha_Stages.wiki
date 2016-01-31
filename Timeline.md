@@ -1,4 +1,5 @@
-                                   TIMELINE (Not finished)
+                                   
+## TIMELINE (Not finished):
 |* December 15, 2015: Ethan Lai creates some code, titled 'Game'. Made in Mozilla Firefox's Scratchpad, it was the start of the epic saga called Kixley.  
 |  
 
@@ -23,7 +24,8 @@
 |* January 9, 2016: Kixley crew moves to a .js file.  
 |
 
-|* January 11, 2016: Kixley crew panics after finding out the .js is corrupted.  
+|* January 11, 2016: Kixley crew panics after finding out the .js is corrupted. Along with this, Kixley Alpha 1.4 is created.  
 |
 
-|* February 1, 2016: Kixley crew plans to enter Beta stages at this time.
+
+|* February 2, 2016: Kixley crew plans to enter Beta stages at this time.
