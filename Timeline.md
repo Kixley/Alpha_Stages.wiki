@@ -28,4 +28,4 @@
 |
 
 
-|* February 2, 2016: Kixley crew plans to enter Beta stages at this time.
+|* February 7, 2016: Kixley crew plans to enter Beta stages at this time.
